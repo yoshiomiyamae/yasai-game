@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://cbe5t1crxdy0e"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_h0i1y"]
+[ext_resource type="PackedScene" uid="uid://co8xiknyhcg6j" path="res://objects/yasai/bitu.tscn" id="2_ik8yf"]
+[ext_resource type="Texture2D" uid="uid://brmppgqto1tkb" path="res://objects/yasai/1.png" id="2_vrqlf"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ik8yf"]
+radius = 16.0
+height = 44.0
+
+[node name="Moyashi" instance=ExtResource("1_h0i1y")]
+NextYasai = ExtResource("2_ik8yf")
+groupName = "moyashi"
+score = 1
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_vrqlf")
+
+[node name="CollisionShape2D" parent="." index="1"]
+shape = SubResource("CapsuleShape2D_ik8yf")

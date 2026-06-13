@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bul1bayk67suh"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_xxhwk"]
+[ext_resource type="Texture2D" uid="uid://c5h0xocp2qg0j" path="res://objects/yasai/11.png" id="2_ys5w2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f12hp"]
+radius = 87.5728
+
+[node name="Suika" instance=ExtResource("1_xxhwk")]
+groupName = "suika"
+score = 1024
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_ys5w2")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(2, 1)
+shape = SubResource("CircleShape2D_f12hp")

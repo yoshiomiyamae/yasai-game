@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://bimk74ldhahcp"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_k7jhv"]
+[ext_resource type="Texture2D" uid="uid://bxfwial8k2v0o" path="res://objects/yasai/6.png" id="2_moq1r"]
+[ext_resource type="PackedScene" uid="uid://d3gcyjnxhmpg" path="res://objects/yasai/nasu.tscn" id="2_niga4"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_niga4"]
+radius = 40.9117
+height = 159.739
+
+[node name="Ninjin" instance=ExtResource("1_k7jhv")]
+NextYasai = ExtResource("2_niga4")
+groupName = "ninjin"
+score = 32
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_moq1r")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(-4, 11)
+rotation = 0.120428
+shape = SubResource("CapsuleShape2D_niga4")

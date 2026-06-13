@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://cycfro1lguna3"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_75c3s"]
+[ext_resource type="PackedScene" uid="uid://br514a8g1ayiv" path="res://objects/yasai/kyuri.tscn" id="2_ij3at"]
+[ext_resource type="Texture2D" uid="uid://cn2ktj5hcq61v" path="res://objects/yasai/3.png" id="2_ns2ev"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ij3at"]
+radius = 28.0
+height = 70.0
+
+[node name="Piman" instance=ExtResource("1_75c3s")]
+NextYasai = ExtResource("2_ij3at")
+groupName = "piman"
+score = 4
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_ns2ev")
+
+[node name="CollisionShape2D" parent="." index="1"]
+shape = SubResource("CapsuleShape2D_ij3at")

@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://d3gcyjnxhmpg"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_i6suq"]
+[ext_resource type="Texture2D" uid="uid://ckaxvjowyhfhg" path="res://objects/yasai/7.png" id="2_4k8vq"]
+[ext_resource type="PackedScene" uid="uid://cjaunkv0rb6x4" path="res://objects/yasai/hourenso.tscn" id="2_h6fk0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_h6fk0"]
+radius = 52.0
+height = 146.486
+
+[node name="Nasu" instance=ExtResource("1_i6suq")]
+NextYasai = ExtResource("2_h6fk0")
+groupName = "nasu"
+score = 64
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_4k8vq")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(6, 9)
+rotation = 0.23911
+shape = SubResource("CapsuleShape2D_h6fk0")

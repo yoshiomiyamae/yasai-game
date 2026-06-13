@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://br514a8g1ayiv"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_mb1tn"]
+[ext_resource type="Texture2D" uid="uid://bgpa605d5bxys" path="res://objects/yasai/4.png" id="2_1lqno"]
+[ext_resource type="PackedScene" uid="uid://cwgaivoxg8i0f" path="res://objects/yasai/tomato.tscn" id="2_v8csb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v8csb"]
+radius = 21.0646
+height = 133.663
+
+[node name="Kyuri" instance=ExtResource("1_mb1tn")]
+NextYasai = ExtResource("2_v8csb")
+groupName = "kyuri"
+score = 8
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_1lqno")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(2, 1)
+rotation = 0.359538
+shape = SubResource("CapsuleShape2D_v8csb")

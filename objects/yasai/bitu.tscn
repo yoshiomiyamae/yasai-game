@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://co8xiknyhcg6j"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_wdqs7"]
+[ext_resource type="Texture2D" uid="uid://cyoi0qg87eym7" path="res://objects/yasai/2.png" id="2_gup3u"]
+[ext_resource type="PackedScene" uid="uid://cycfro1lguna3" path="res://objects/yasai/piman.tscn" id="2_rogum"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rogum"]
+radius = 20.0
+height = 74.0
+
+[node name="Bitu" instance=ExtResource("1_wdqs7")]
+NextYasai = ExtResource("2_rogum")
+groupName = "bitu"
+score = 2
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_gup3u")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(-3, 0)
+shape = SubResource("CapsuleShape2D_rogum")

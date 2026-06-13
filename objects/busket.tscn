@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://bvtw5w5thv1f1"]
+
+[ext_resource type="Texture2D" uid="uid://dw3xjpxyjwii4" path="res://objects/pan.png" id="1_2pem7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cf7qh"]
+size = Vector2(16, 680)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2pem7"]
+size = Vector2(424, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_br8si"]
+size = Vector2(424, 16)
+
+[node name="Busket" type="StaticBody2D"]
+
+[node name="Pan" type="Sprite2D" parent="."]
+position = Vector2(183, 643)
+scale = Vector2(0.745473, 0.745473)
+texture = ExtResource("1_2pem7")
+
+[node name="Left" type="CollisionShape2D" parent="."]
+position = Vector2(-16, 628)
+shape = SubResource("RectangleShape2D_cf7qh")
+
+[node name="Right" type="CollisionShape2D" parent="."]
+position = Vector2(392, 628)
+shape = SubResource("RectangleShape2D_cf7qh")
+
+[node name="Bottom" type="CollisionShape2D" parent="."]
+position = Vector2(188, 960)
+shape = SubResource("RectangleShape2D_2pem7")
+
+[node name="Top" type="StaticBody2D" parent="." groups=["full"]]
+position = Vector2(188, 352)
+rotation = -3.14159
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Top" groups=["full"]]
+position = Vector2(7.62939e-05, 48)
+shape = SubResource("RectangleShape2D_br8si")
+one_way_collision = true
+one_way_collision_margin = 0.0
+
+[node name="Line2D" type="Line2D" parent="."]
+z_index = 999
+position = Vector2(-5, 312)
+points = PackedVector2Array(-19, 0, 405, 0)
+width = 1.0
+default_color = Color(1, 0, 0, 0.403922)

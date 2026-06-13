@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dr2mvkv4h4c3k"]
+
+[ext_resource type="Script" uid="uid://0g02688beku7" path="res://objects/player.gd" id="1_eqqp1"]
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_eqqp1")
+
+[node name="Line2D" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0, 0, 640)
+width = 1.0

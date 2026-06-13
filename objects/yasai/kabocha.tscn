@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://ogvpjoeisqhi"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_mj170"]
+[ext_resource type="Texture2D" uid="uid://b05beqcukyiie" path="res://objects/yasai/9.png" id="2_4vty1"]
+[ext_resource type="PackedScene" uid="uid://bg2hs3dgswcvy" path="res://objects/yasai/kyabetu.tscn" id="2_ndgsm"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ndgsm"]
+radius = 57.0
+height = 142.0
+
+[node name="Kabocha" instance=ExtResource("1_mj170")]
+NextYasai = ExtResource("2_ndgsm")
+groupName = "kabocha"
+score = 256
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_4vty1")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(0, 9)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_ndgsm")

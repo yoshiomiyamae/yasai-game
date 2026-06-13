@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://bg2hs3dgswcvy"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_21nfr"]
+[ext_resource type="PackedScene" uid="uid://bul1bayk67suh" path="res://objects/yasai/suika.tscn" id="2_7pjsg"]
+[ext_resource type="Texture2D" uid="uid://dpqj587lq64i0" path="res://objects/yasai/10.png" id="2_xfwpx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7pjsg"]
+radius = 68.0
+height = 156.0
+
+[node name="Kyabetu" instance=ExtResource("1_21nfr")]
+NextYasai = ExtResource("2_7pjsg")
+groupName = "kyabetu"
+score = 512
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_xfwpx")
+
+[node name="CollisionShape2D" parent="." index="1"]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_7pjsg")

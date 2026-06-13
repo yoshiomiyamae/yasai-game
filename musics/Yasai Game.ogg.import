@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dnw1ltoqh44ko"
+path="res://.godot/imported/Yasai Game.ogg-c103369be1a8069734606bcbbf310851.oggvorbisstr"
+
+[deps]
+
+source_file="res://musics/Yasai Game.ogg"
+dest_files=["res://.godot/imported/Yasai Game.ogg-c103369be1a8069734606bcbbf310851.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

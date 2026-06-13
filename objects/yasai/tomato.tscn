@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://cwgaivoxg8i0f"]
+
+[ext_resource type="PackedScene" uid="uid://bkkcwy23e7bmg" path="res://objects/yasai/yasai.tscn" id="1_d8int"]
+[ext_resource type="Texture2D" uid="uid://6ogv0xug033" path="res://objects/yasai/5.png" id="2_8qdw8"]
+[ext_resource type="PackedScene" uid="uid://bimk74ldhahcp" path="res://objects/yasai/ninjin.tscn" id="2_sar8r"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sar8r"]
+radius = 38.0
+height = 88.0
+
+[node name="Tomato" instance=ExtResource("1_d8int")]
+NextYasai = ExtResource("2_sar8r")
+groupName = "tomato"
+score = 16
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_8qdw8")
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(0, 4)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_sar8r")
